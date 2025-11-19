@@ -1,0 +1,140 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /Resources 4 0 R /MediaBox [0 0 612 792] /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> /F2 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> >> >>
+endobj
+5 0 obj
+<< /Length 2500 >>
+stream
+BT
+/F2 24 Tf
+50 750 Td
+(CHANDU MARRU) Tj
+0 -30 Td
+/F1 10 Tf
+(Senior Java Full Stack Developer) Tj
+0 -15 Td
+(Philadelphia, PA | chandum9642@gmail.com | +1 (609) 701-1377) Tj
+0 -15 Td
+(LinkedIn: linkedin.com/in/chandumarru964232 | GitHub: github.com/chandurao77) Tj
+0 -40 Td
+/F2 14 Tf
+(PROFESSIONAL SUMMARY) Tj
+0 -20 Td
+/F1 10 Tf
+(Senior Java Full Stack Developer with 8+ years of experience designing and maintaining) Tj
+0 -12 Td
+(enterprise-level applications across banking, finance, healthcare, and retail domains.) Tj
+0 -12 Td
+(Expert in Java, Spring Boot, Microservices, React.js, and cloud-native architectures.) Tj
+0 -30 Td
+/F2 14 Tf
+(CORE COMPETENCIES) Tj
+0 -20 Td
+/F1 10 Tf
+(Backend: Java, Spring Boot, Spring Core, Spring Security, Microservices, REST APIs, GraphQL) Tj
+0 -12 Td
+(Frontend: React.js, Redux, Angular, TypeScript, HTML5, CSS3, Material UI) Tj
+0 -12 Td
+(Databases: MySQL, PostgreSQL, MongoDB, CosmosDB, Redis, Elasticsearch) Tj
+0 -12 Td
+(Cloud & DevOps: AWS, Azure, Docker, Kubernetes, Jenkins, GitHub Actions, Terraform) Tj
+0 -12 Td
+(Messaging: Apache Kafka, RabbitMQ, JMS, Event-Driven Architecture) Tj
+0 -12 Td
+(Security: OAuth 2.0, JWT, Spring Security, TDD, JUnit, Mockito) Tj
+0 -30 Td
+/F2 14 Tf
+(PROFESSIONAL EXPERIENCE) Tj
+0 -20 Td
+/F2 12 Tf
+(Prompt Engineer / Java Full Stack Developer) Tj
+/F1 10 Tf
+0 -12 Td
+(Comcast | October 2025 - Present) Tj
+0 -12 Td
+(• Working on full-stack solutions and prompt engineering for enterprise-grade interfaces) Tj
+0 -12 Td
+(• Building scalable digital media platform solutions with modern technologies) Tj
+0 -20 Td
+/F2 12 Tf
+(Senior Full Stack Developer) Tj
+/F1 10 Tf
+0 -12 Td
+(TD Bank | September 2024 - September 2025) Tj
+0 -12 Td
+(• Architected banking microfrontends with real-time dashboards and state management) Tj
+0 -12 Td
+(• Optimized performance using SSR, ISR, lazy-loading achieving 99.9% uptime) Tj
+0 -20 Td
+/F2 12 Tf
+(Senior Full Stack Developer) Tj
+/F1 10 Tf
+0 -12 Td
+(Win Supply | July 2023 - August 2024) Tj
+0 -12 Td
+(• Developed modular microfrontend applications for supply chain operations) Tj
+0 -12 Td
+(• Integrated SAP and Infor CloudSuite with real-time inventory tracking) Tj
+0 -20 Td
+/F2 12 Tf
+(Full Stack Developer) Tj
+/F1 10 Tf
+0 -12 Td
+(AIG | April 2022 - February 2023) Tj
+0 -12 Td
+(• Modernized insurance claims and risk management portals) Tj
+0 -12 Td
+(• Delivered solutions used by thousands of policyholders and internal users) Tj
+0 -20 Td
+/F2 12 Tf
+(Software Developer) Tj
+/F1 10 Tf
+0 -12 Td
+(EWall Solutions | January 2017 - November 2021) Tj
+0 -12 Td
+(• Developed scalable Java applications using Spring Framework and microservices) Tj
+0 -12 Td
+(• Applied MVC, TDD, and CI/CD practices to deliver stable, maintainable solutions) Tj
+0 -30 Td
+/F2 14 Tf
+(TECHNICAL SKILLS) Tj
+0 -20 Td
+/F1 10 Tf
+(Languages: Java, JavaScript, TypeScript, Python, SQL) Tj
+0 -12 Td
+(Frameworks: Spring Boot, Spring Security, React, Angular, Node.js, Next.js) Tj
+0 -12 Td
+(Tools: Docker, Kubernetes, Jenkins, Maven, Gradle, Git, Terraform) Tj
+0 -30 Td
+/F2 14 Tf
+(CERTIFICATIONS & EDUCATION) Tj
+0 -20 Td
+/F1 10 Tf
+(• AWS Certified Solutions Architect) Tj
+0 -12 Td
+(• Oracle Certified Associate Java Programmer) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000214 00000 n 
+0000000366 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2916
+%%EOF

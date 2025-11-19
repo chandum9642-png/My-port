@@ -1,0 +1,10 @@
+/* App Styles */
+.app {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .app {
+    overflow-x: hidden;
+  }
+}
